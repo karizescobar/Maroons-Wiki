@@ -1,0 +1,62 @@
+.infobox {
+  float: right;
+  clear: right;
+  width: 300px;
+  margin: 0 0 18px 22px;
+  background-color: #f8f9fa;
+  border: 1px solid #a2a9b1;
+  padding: 6px;
+  font-size: 0.83rem;
+  line-height: 1.45;
+}
+
+.infobox-title {
+  background-color: #d8e2eb;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1rem;
+  padding: 6px;
+  margin-bottom: 6px;
+}
+
+.infobox-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid #c8ccd1;
+}
+
+.infobox-caption {
+  text-align: center;
+  font-size: 0.76rem;
+  color: #54595d;
+  padding: 4px 2px 8px 2px;
+}
+
+.infobox-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.infobox-table th {
+  text-align: left;
+  width: 38%;
+  padding: 4px 6px;
+  vertical-align: top;
+  border-top: 1px solid #eaecf0;
+  color: #202122;
+}
+
+.infobox-table td {
+  padding: 4px 6px;
+  vertical-align: top;
+  border-top: 1px solid #eaecf0;
+}
+
+@media (max-width: 720px) {
+  .infobox {
+    float: none;
+    width: 100%;
+    margin: 0 0 18px 0;
+  }
+}

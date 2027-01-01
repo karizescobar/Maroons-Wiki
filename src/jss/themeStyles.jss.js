@@ -1,0 +1,30 @@
+export const wikiJssStyles = {
+  articleBadge: {
+    display: "inline-block",
+    fontSize: "0.72rem",
+    fontWeight: 600,
+    textTransform: "uppercase",
+    letterSpacing: "0.04em",
+    padding: "2px 8px",
+    marginLeft: "10px",
+    backgroundColor: "#eaecf0",
+    border: "1px solid #a2a9b1",
+    color: "#202122",
+    verticalAlign: "middle",
+  },
+  etymologyNote: {
+    backgroundColor: "#f8f9fa",
+    borderLeft: "4px solid #3366cc",
+    padding: "10px 14px",
+    margin: "12px 0 18px 0",
+    fontSize: "0.9rem",
+  },
+  closeButton: {
+    marginTop: "6px",
+    padding: "6px 14px",
+    border: "1px solid #a2a9b1",
+    backgroundColor: "#f8f9fa",
+    cursor: "pointer",
+    fontWeight: 600,
+  },
+};
